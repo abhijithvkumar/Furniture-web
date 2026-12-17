@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY FURNITURE</title>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- favicon -->
+    <link
+      rel="icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_l8sol5fFmibhnPJilTTTz0A4ZbmYW0rL7QKcgkRhEy7yiHZQMXHKabM&s=10.jpg"
+    />
+    <!-- Fontawesome Cdn link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <!-- Goole fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <!-- brand -->
+      <a class="brand" href="">
+        <i class="fa-xl fa-solid fa-chair"></i>
+        <h3 class="brandName">My Furniture</h3>
+      </a>
+      <!-- checkbox -->
+      <input type="checkbox" id="check" />
+      <label class="icons" for="check">
+        <!-- Menu Icon -->
+        <i id="menuIcon" class="fa-solid fa-bars"></i>
+        <!-- Cancel Icon -->
+        <i id="cancelIcon" class="fa-solid fa-x"></i>
+      </label>
+      <!-- navlinks -->
+      <ul class="navLinks">
+        <li class="links"><a href="#home" class="link">HOME</a></li>
+        <li class="links"><a href="#product" class="link">PRODUCTS</a></li>
+        <li class="links"><a href="#banner" class="link">ABOUTS</a></li>
+        <li class="links"><a href="#contact" class="link">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <!-- Text content -->
+      <div class="heroText">
+        <h1 class="heroTitle">MODERN FURNITURE FOR YOUR HOME</h1>
+        <p class="heroPara">
+          Discover stylish and comfortable furniture for your living room,
+          bedroom and office.
+        </p>
+        <button class="heroButton">Shop Now</button>
+      </div>
+      <!-- Image Content -->
+      <div class="heroImage">
+        <img
+          class="furnitureImage"
+          src="./images/Modern Designed Tan Leather Living Room.png"
+          alt="no image"
+        />
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="product" class="products">
+      <!-- Heading -->
+      <h1 class="productHead">Our Products</h1>
+      <!-- productContainer -->
+      <div class="productContainer">
+        <!-- card1 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/Sofa.png" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">Sofa</h3>
+          <!-- product price -->
+          <p class="price">$ 150</p>
+          <!-- button -->
+          <button class="prodButton">Buy Now</button>
+        </div>
+        <!-- card2 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/Chair.png" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">Chair</h3>
+          <!-- product price -->
+          <p class="price">$ 89</p>
+          <!-- button -->
+          <button class="prodButton">Buy Now</button>
+        </div>
+        <!-- card3 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/bed.png" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">Bed</h3>
+          <!-- product price -->
+          <p class="price">$ 400</p>
+          <!-- button -->
+          <button class="prodButton">Buy Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner -->
+    <section id="banner" class="banner">
+      <h2 class="aboutHead">About Us</h2>
+      <p class="aboutPara">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae vero,
+        porro qui minima laborum nostrum impedit aspernatur ex quaerat nihil
+        aliquid placeat, veritatis fuga cum. Ullam deleniti ducimus alias
+        quidem?
+      </p>
+      <button class="aboutButton">Lets's Talk</button>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="contact">
+      <!-- contact us -->
+      <div class="contactDiv">
+        <h3 class="contactHead">Contact Us</h3>
+        <h4 class="contactPhn">+001-5455555</h4>
+        <p class="contactMail">info@gmail.com</p>
+        <div class="socialIcons">
+          <a class="iconLink" href="https://www.facebook.com/login/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+          <a class="iconLink" href="https://www.instagram.com/accounts/login/" target="_blank" ><i class="fa-brands fa-instagram"></i></a>
+          <a class="iconLink" href="https://x.com/?lang=en" target="_blank" ><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <!-- Subscribe -->
+       <div class="subscribe">
+        <h3 class="subHead">Join Us Mail</h3>
+        <div class="box">
+          <input class="subInput" type="email" placeholder="Email">
+          <button class="subButton">Join</button>
+        </div>
+       </div>
+    </section>
+    <!-- foot -->
+     <p class="footer">&copy; Designed by Nov 26 Luminar Technolab All rights reserved</p>
+  </body>
+</html>
